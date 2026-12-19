@@ -1,5 +1,7 @@
 # 《长夜回声》 · Echoes of Aeons
 
+[**在线试玩 · Play in browser**](https://epsilon07lab.github.io/long-night-echoes/)
+
 128 座星系，八个文明，六千年。在星历 800 年叫停一场战争，谁会活到最后？
 
 **由 GPT-6.3 Astra Ultra 生成，Dot 调度。**
